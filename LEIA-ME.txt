@@ -1,0 +1,18 @@
+VAMOS BRINCAR! — versão 2
+
+COMO JOGAR AGORA
+Abra index.html em um navegador. Os jogos funcionam sem bibliotecas externas.
+No celular, alguns visualizadores de arquivos não executam JavaScript; use um navegador ou a versão publicada.
+
+COMO INSTALAR COMO APP (PWA)
+1. Publique todos os arquivos desta pasta, preservando os nomes, num serviço de hospedagem estática com HTTPS (por exemplo GitHub Pages ou Netlify).
+2. Abra o endereço publicado no celular e aguarde o carregamento completo.
+3. iPhone: Safari > Compartilhar > Adicionar à Tela de Início (se houver, habilite Abrir como App da Web).
+   Android: Chrome > menu ⋮ > Instalar app ou Adicionar à tela inicial. O botão de instalação dentro da página pode aparecer quando o navegador oferecer essa opção.
+4. A versão publicada inclui um service worker para uso offline depois da primeira visita bem-sucedida. O recurso de voz usa a síntese do próprio navegador/dispositivo e pode depender de uma voz em português instalada ou de internet.
+
+Arquivos: index.html (jogos e interface), manifest.webmanifest (configuração de instalação), sw.js (cache offline), icon-192.png e icon-512.png (ícones).
+Não há anúncios, contas, serviços externos nem coleta de dados pelo código. A preferência de voz é guardada no navegador quando permitido.
+
+ATUALIZAR UMA VERSÃO EXISTENTE NO GITHUB PAGES
+Substitua os arquivos na raiz do mesmo repositório. Aguarde a publicação e abra novamente a página online. Se a versão anterior continuar aparecendo, feche e reabra o aplicativo após a atualização.
